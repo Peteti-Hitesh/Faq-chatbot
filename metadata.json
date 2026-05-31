@@ -1,0 +1,6 @@
+{
+  "name": "FAQ Chatbot",
+  "description": "An intelligent FAQ Chatbot that performs text preprocessing, tokenization, TF-IDF cosine similarity, and Gemini Embeddings semantic matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
